@@ -31,23 +31,6 @@
 
 </div>
 
-## ◈ Mass & Gravity
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=ParitoshShukla358&show_icons=true&hide=stars&hide_border=true&include_all_commits=true&bg_color=000000&title_color=FF8C42&text_color=FFD9A0&icon_color=FF6A00&ring_color=FF6A00" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ParitoshShukla358&layout=compact&hide_border=true&langs_count=6&bg_color=000000&title_color=FF8C42&text_color=FFD9A0" alt="Top languages" />
-
-<br/>
-
-<img src="https://streak-stats.demolab.com/?user=ParitoshShukla358&hide_border=true&background=000000&border=FF6A00&stroke=FF6A00&ring=FF8C42&fire=FFB347&currStreakNum=FFD9A0&sideNums=FFD9A0&currStreakLabel=FF8C42&sideLabels=FF8C42&dates=8A6A52" alt="GitHub streak" />
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ParitoshShukla358&bg_color=000000&color=FF8C42&line=FF6A00&point=FFD9A0&area=true&area_color=FF6A00&hide_border=true" alt="Activity graph" width="100%" />
-
-</div>
-
 ## ◈ Orbiting Projects
 
 | Project | What it is |
