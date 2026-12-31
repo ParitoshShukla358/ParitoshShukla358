@@ -1,9 +1,7 @@
 <div align="center">
-  <img src="assets/ton618.svg" alt="Paritosh Shukla — just a learning mf. Counter-Strike 1.6, anime, sketching." width="100%" />
+  <img src="assets/ton618.svg" alt="A black hole labelled TON 618, with the text: Paritosh Shukla, just a learning mf, paritosh618." width="100%" />
 </div>
 
-## About
+I'm Paritosh Shukla (paritosh618). Just a learning mf.
 
-I'm **Paritosh Shukla** (`paritosh618`). Just a learning mf.
-
-Into Counter-Strike 1.6, anime, and sketching. My favorite black hole is **TON 618** — a quasar about 66 billion times the Sun's mass, 10.4 billion light-years away.
+Nothing public to show yet, so here's my favorite black hole: TON 618, 66 billion solar masses, 10.4 billion light-years away. The rest of my time goes to Counter-Strike 1.6, anime, and sketching.
