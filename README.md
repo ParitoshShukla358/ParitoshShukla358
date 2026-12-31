@@ -1,6 +1,4 @@
-<div align="center">
-  <img src="assets/ton618.svg" alt="A black hole labelled TON 618, with the text: Paritosh Shukla, just a learning mf, paritosh618." width="100%" />
-</div>
+<img src="assets/banner.png" alt="Paritosh Shukla — paritosh618. A black hole labeled TON 618, 66 billion solar masses." width="100%" />
 
 I'm Paritosh Shukla (paritosh618). Just a learning mf.
 
